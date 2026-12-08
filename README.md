@@ -8,11 +8,11 @@ Senior Flutter Developer in Chennai, India. I've built Android and iOS apps full
 
 ### Tech stack
 
-**Mobile:** Flutter, Dart 3, Kotlin, Method Channels, Android, iOS
-**Architecture:** Clean Architecture, MVVM, BLoC / Cubit, Riverpod, Provider, GetX, Dependency Injection
-**Data and APIs:** REST (Dio), JWT, FlutterSecureStorage, SQLite, Hive, Firebase (Auth, Firestore, FCM, Crashlytics, Analytics)
-**Quality and delivery:** unit, widget and integration tests (Mocktail, 80%+ coverage), Flutter DevTools, Sentry, Fastlane, GitHub Actions
-**Backend:** Python (Django, FastAPI), PostgreSQL
+- **Mobile:** Flutter, Dart 3, Kotlin, Method Channels, Android, iOS
+- **Architecture:** Clean Architecture, MVVM, BLoC / Cubit, Riverpod, Provider, GetX, Dependency Injection
+- **Data and APIs:** REST (Dio), JWT, FlutterSecureStorage, SQLite, Hive, Firebase (Auth, Firestore, FCM, Crashlytics, Analytics)
+- **Quality and delivery:** unit, widget and integration tests (Mocktail, 80%+ coverage), Flutter DevTools, Sentry, Fastlane, GitHub Actions
+- **Backend:** Python (Django, FastAPI), PostgreSQL
 
 ### Apps I've shipped
 
